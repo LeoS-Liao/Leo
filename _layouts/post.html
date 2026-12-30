@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<article class="post">
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title }}</h1>
+    <time class="post-date" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%Y 年 %m 月 %d 日" }}</time>
+  </header>
+  <div class="post-content">
+    {{ content }}
+  </div>
+  <p class="back-link"><a href="{{ '/' | relative_url }}">← 返回首页</a></p>
+</article>
