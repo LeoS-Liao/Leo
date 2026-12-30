@@ -38,7 +38,7 @@ body {
   padding: 0 24px;
 }
 
-.site-header { padding-top: 64px; padding-bottom: 40px; }
+.site-header { padding-top: 64px; padding-bottom: 26px; border-bottom: 1px solid var(--line); }
 
 .site-title {
   display: inline-block;
@@ -49,9 +49,9 @@ body {
   letter-spacing: 0.02em;
 }
 
-.site-desc { margin: 10px 0 0; color: var(--muted); font-size: 0.92rem; }
+.site-desc { margin: 12px 0 0; color: var(--muted); font-size: 0.92rem; line-height: 1.9; }
 
-.content { min-height: 50vh; padding-bottom: 72px; }
+.content { min-height: 50vh; padding-top: 44px; padding-bottom: 72px; }
 
 .site-footer {
   padding-top: 32px;
