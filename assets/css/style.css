@@ -70,6 +70,20 @@ a:hover { text-decoration: underline; }
 .post-item:last-child { border-bottom: none; }
 
 .post-item-title { font-size: 1.15rem; font-weight: 600; color: var(--fg); }
+
+.pin-badge {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 0 6px;
+  border-radius: 4px;
+  background: var(--accent);
+  color: var(--bg);
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1.6;
+  vertical-align: 2px;
+}
+
 .post-item-title:hover { color: var(--accent); text-decoration: none; }
 
 .post-item-date { display: block; margin-top: 4px; color: var(--muted); font-size: 0.82rem; }
